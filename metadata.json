@@ -1,0 +1,6 @@
+{
+  "name": "ShaderLab",
+  "description": "A minimalist dark-themed workspace for real-time, stackable WebGL shader effects on images and videos with true-size export capabilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
